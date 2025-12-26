@@ -1,0 +1,5 @@
+name: stock_board_concept_name_em  # 东方财富-概念板块
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: all
+collection: concept_name  # MongoDB 集合名称
+index_key: '板块代码'

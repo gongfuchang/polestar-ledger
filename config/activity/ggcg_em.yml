@@ -1,0 +1,8 @@
+name: stock_ggcg_em  # 股东增减持
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: all
+params:
+  symbol: "全部"  # 接口参数，获取所有高管持股数据
+collection: ggcg  # MongoDB 集合名称
+date_key: '公告日'
+combine_key: '代码'

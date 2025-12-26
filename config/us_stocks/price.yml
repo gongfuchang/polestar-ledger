@@ -1,0 +1,14 @@
+name: stock_zh_a_hist  # 历史行情数据-东财
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: symbol
+batch_size: 1
+params:
+  start_date: ${start_date}      # 接口日期参数模板
+  symbol: ${key}      # 接口股票代码参数模板
+  adjust: qfq
+  period: daily
+collection: price       # MongoDB 集合名称
+start_date: 20250609        # 接口支持的最小日期
+date_key: '日期'
+index_key: 'symbol'
+combine_key: '日期'

@@ -1,0 +1,15 @@
+name: stock_zh_a_hist_min_em  # 分时数据-东财
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: symbol
+batch_size: 1  # 批量获取数据的大小
+params:
+  symbol: ${key}  # 接口股票代码参数模板
+  start_date: ${start_date}  # 默认开始日期时间
+  end_date: ${now}  # 默认结束日期时间
+  period: 1  # 默认时间周期
+  adjust: qfq  # 默认复权调整
+start_date: 20250714
+collection: price_1m  # MongoDB 集合名称
+date_key: '时间'
+index_key: 'symbol'
+combine_key: '时间'

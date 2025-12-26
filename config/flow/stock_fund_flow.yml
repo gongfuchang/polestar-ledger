@@ -1,0 +1,10 @@
+name: stock_individual_fund_flow  # 东方财富网-数据中心-个股资金流向
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: symbol
+params:
+  stock: ${key}  # 股票代码
+  market: sh  # 市场代码: 上海证券交易所: sh, 深证证券交易所: sz, 北京证券交易所: bj
+collection: individual_fund_flow  # MongoDB 集合名称
+date_key: '日期'
+index_key: symbol
+combine_key: '日期'

@@ -1,0 +1,11 @@
+name: stock_jgdy_tj_em  # 机构调研-统计
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+# 其中 all 表示返回所有，check-point 表示通过日期检查点获取数据，
+# daily 表示每日更新数据，symbol 表示通过股票代码获取数据，
+# concept 表示通过概念板块获取数据，board 表示通过行业板块获取数据，
+retrieve_type: check-point
+params:
+  date: ${key}      # 接口日期参数模板
+collection: jgdy_tj       # MongoDB 集合名称
+date_key: '接待日期'
+combine_key: '序号'

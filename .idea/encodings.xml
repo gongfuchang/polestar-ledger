@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/analyzer/basic_ta_shape.json" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/analyzer/daban_basic_shape.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/analyzer/daban_notify.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/analyzer/daban_shape.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/analyzer/ktalib/daban_shape_lib.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/analyzer/test.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/analyzer/tools/clock.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/analyzer/tools/log.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/test/analyzer/daban/daban_monitor.log" charset="GBK" />
+    <file url="file://$PROJECT_DIR$/test/analyzer/daban/test_daban_notify.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/test/analyzer/shape/test_daban_shape.py" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/test/analyzer/shape/test_daban_shape_detect.py" charset="UTF-8" />
+    <file url="PROJECT" charset="UTF-8" />
+  </component>
+</project>

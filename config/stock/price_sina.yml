@@ -1,0 +1,27 @@
+name: stock_zh_a_daily  # 历史行情数据-新浪
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: symbol
+batch_size: 10  # 批量获取数据的大小
+params:
+  start_date: ${start_date}      # 接口日期参数模板
+  end_date: ${now}
+  symbol: ${key}      # 接口股票代码参数模板
+  adjust: qfq
+mappings:
+  symbol: 股票代码
+  date: 日期
+  open: 开盘
+  high: 最高
+  low: 最低
+  close: 收盘
+  volume: 成交量
+  amount: 成交额
+  outstanding_share: 流动股本
+  turnover: 换手率
+symbol_with_market: True # 新浪接口，以 symbol 作为参数时，需要附加市场代码比如 sz/sh/bj
+dt_format: '%Y-%m-%d'
+collection: price_sina       # MongoDB 集合名称
+start_date: 20220101        # 接口支持的最小日期
+date_key: 'date'
+index_key: 'symbol'
+combine_key: 'date'

@@ -1,0 +1,10 @@
+name: stock_zt_pool_previous_em  # 东方财富网-行情中心-涨停板行情-昨日涨停股池
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: daily
+params:
+  date: ${key}  # 接口日期参数模板
+collection: limit_up_pre  # MongoDB 集合名称
+start_date: 20220101
+date_key: 'date'
+combine_key: '代码'
+batch_size: 1

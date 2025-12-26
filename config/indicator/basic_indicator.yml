@@ -1,0 +1,10 @@
+name: stock_a_indicator_lg  # 乐咕乐股-A 股个股指标
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: symbol
+params:
+  symbol: ${key}  # 接口股票代码参数模板
+collection: basic_indicator  # MongoDB 集合名称
+date_key: 'trade_date'
+index_key: 'symbol'
+combine_key: 'trade_date'
+sleep_interval: 5

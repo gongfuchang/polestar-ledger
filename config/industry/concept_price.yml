@@ -1,0 +1,14 @@
+name: stock_board_concept_hist_em  # 东方财富-沪深板块-概念板块-历史行情数据
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: concept_name
+params:
+  symbol: ${key}  # 接口概念板块代码参数模板
+  period: daily  # 周期
+  start_date: ${start_date}  # 开始日期
+  end_date: ${now}  # 结束日期
+  adjust: ''  # 复权类型
+collection: concept_price  # MongoDB 集合名称
+start_date: 20220101
+date_key: '日期'
+index_key: 'concept_name'
+combine_key: '日期'

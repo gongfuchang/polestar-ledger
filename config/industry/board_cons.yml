@@ -1,0 +1,8 @@
+name: stock_board_industry_cons_em  # 东方财富-板块成份股
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: board
+params:
+  symbol: ${key}  # 接口股票代码参数模板
+collection: board_cons  # MongoDB 集合名称
+index_key: 'board'
+combine_key: '代码'

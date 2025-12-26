@@ -1,0 +1,14 @@
+name: stock_board_industry_hist_em  # 东方财富-指数-日频
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: board_name
+params:
+  symbol: ${key}  # 接口板块代码参数模板
+  start_date: ${start_date}  # 开始日期
+  end_date: ${now}  # 结束日期
+  period: 日k  # 周期
+  adjust: 'qfq'  # 复权类型
+collection: board_price  # MongoDB 集合名称
+start_date: 20220101
+date_key: '日期'
+index_key: 'board_name'
+combine_key: '日期'

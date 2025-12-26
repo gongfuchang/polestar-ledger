@@ -1,0 +1,7 @@
+name: stock_xgsr_ths  # 同花顺-新股上市日收益
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: all
+collection: ipo
+index_key: '股票代码'
+date_key: '上市日期'
+batch_size: 1

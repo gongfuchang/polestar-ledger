@@ -1,0 +1,3 @@
+date,start_time,end_time,index,page_size,error
+20250513,1355,1400,0,60,"HTTPSConnectionPool(host='apphis.longhuvip.com', port=443): Max retries exceeded with url: /w1/api/index.php (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E1F01AA500>, 'Connection to apphis.longhuvip.com timed out. (connect timeout=None)'))"
+20250728,1025,1030,0,60,"HTTPSConnectionPool(host='apphis.longhuvip.com', port=443): Max retries exceeded with url: /w1/api/index.php (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001E180523D00>, 'Connection to apphis.longhuvip.com timed out. (connect timeout=None)'))"

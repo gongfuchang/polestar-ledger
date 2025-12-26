@@ -1,0 +1,12 @@
+name: stock_us_famous_spot_em  # 历史行情数据-东财
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: all
+batch_size: 1
+params:
+  start_date: ${start_date}      # 接口日期参数模板
+  symbol: 科技类
+collection: famous_stock       # MongoDB 集合名称
+start_date: 20250609        # 接口支持的最小日期
+date_key: '日期'
+index_key: 'symbol'
+combine_key: '日期'

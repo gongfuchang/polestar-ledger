@@ -1,0 +1,10 @@
+name: stock_sse_deal_daily  # 上海证券交易所-每日概况
+# 数据获取方式：all|check-point|daily|symbol|concept|board
+retrieve_type: daily
+params:
+  date: ${key}      # 接口日期参数模板
+collection: sse_daily       # MongoDB 集合名称
+start_date: 20220101
+date_key: 'date'
+combine_key: '单日情况'
+batch_size: 1
